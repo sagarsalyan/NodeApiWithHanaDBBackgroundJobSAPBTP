@@ -1,0 +1,12 @@
+applications:
+  - name: batchjob-api
+    random-route: true
+    memory: 256M
+    buildpacks:
+      - nodejs_buildpack
+    
+    env:
+      HANA_SERVER: "37dd7c23-fde4-4a07-a6d2-1f296417337a.hna1.prod-us10.hanacloud.ondemand.com:443"
+      HANA_USER: "EEBCCD3B4A1E4A4B835B404E3671B756_357FHEPHXWFUA238TQP460371_RT"
+      HANA_PASS: "!=6IpNZ_<=:OGVW@7}RE#l=3:i0*}#!CNnYPAir)5;p^N<e44!o_:IT#^q(@V#qgMqRgDA]Hu-rI*-vEkLh+|eGfYPD} Ma~p]dx~U?oMLWY hX#Y0z2C6~JE=TQ-J#O"
+
